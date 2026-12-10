@@ -1,10 +1,12 @@
 # Hệ thống Lớp học Trực tuyến (EduClass MERN — Online Classroom)
 
-Đồ án Tiểu luận Cuối kỳ — **Môn: Lập trình Web (MERN Stack)**  
+Đồ án Tiểu luận Cuối kỳ — **Học phần: Phát triển ứng dụng web (`037021002`) — Lập trình Web (MERN Stack)**  
 Chủ đề: **Xây dựng Hệ thống Lớp học Trực tuyến (Online Classroom)** *(dựa trên danh sách 40 Best Web App Ideas for Students Project — iTechnolabs)*
 
+- **Trường / Khoa:** Trường Đại học Công nghệ Đồng Nai (DNTU) — Khoa Công nghệ Thông tin
 - **Sinh viên thực hiện:** Nguyễn Hoàng Xuân Khoa
 - **Mã số sinh viên (MSSV):** 1822041299
+- **Giảng viên hướng dẫn:** ThS. Trần Sơn Hải
 - **Hình thức:** Cá nhân
 - **Báo cáo tiểu luận hoàn chỉnh:**
   - Bản Word (`.docx`): [`Bao_Cao_Tieu_Luan_Online_Classroom_1822041299.docx`](./Bao_Cao_Tieu_Luan_Online_Classroom_1822041299.docx)
